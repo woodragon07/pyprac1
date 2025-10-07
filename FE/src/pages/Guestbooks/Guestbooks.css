@@ -1,0 +1,23 @@
+.guestbook-container {
+  padding: 20px;
+  max-width: 600px;
+  margin: auto;
+}
+
+.guestbook-container form {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.guestbook-container ul {
+  list-style: none;
+  padding: 0;
+}
+
+.guestbook-container li {
+  margin-bottom: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
